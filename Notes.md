@@ -12,3 +12,7 @@ sudo iptables -t nat -I OUTPUT -p tcp -o lo --dport 587 -j REDIRECT --to-ports 2
 ##Useful Directories
 
 Many useful information can be found [here](http://www.tldp.org/LDP/sag/html/fs-background.html)
+
+## clearing old files
+
+find /tmp -type f -mtime +7 -name '*.xml' -execdir rm -- {} +
